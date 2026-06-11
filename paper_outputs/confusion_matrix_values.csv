@@ -1,0 +1,676 @@
+model,actual_label,predicted_label,count
+SVM,clasp,clasp,146
+SVM,clasp,down,0
+SVM,clasp,home,20
+SVM,clasp,lb,10
+SVM,clasp,left,0
+SVM,clasp,leftrunning,0
+SVM,clasp,lt,2
+SVM,clasp,paper,31
+SVM,clasp,rb,1
+SVM,clasp,right,0
+SVM,clasp,rock,1
+SVM,clasp,rt,1
+SVM,clasp,scissors,2
+SVM,clasp,thumb,0
+SVM,clasp,up,0
+SVM,down,clasp,0
+SVM,down,down,245
+SVM,down,home,0
+SVM,down,lb,0
+SVM,down,left,0
+SVM,down,leftrunning,0
+SVM,down,lt,0
+SVM,down,paper,0
+SVM,down,rb,0
+SVM,down,right,0
+SVM,down,rock,0
+SVM,down,rt,0
+SVM,down,scissors,0
+SVM,down,thumb,0
+SVM,down,up,0
+SVM,home,clasp,0
+SVM,home,down,0
+SVM,home,home,143
+SVM,home,lb,0
+SVM,home,left,0
+SVM,home,leftrunning,0
+SVM,home,lt,17
+SVM,home,paper,8
+SVM,home,rb,0
+SVM,home,right,0
+SVM,home,rock,2
+SVM,home,rt,0
+SVM,home,scissors,18
+SVM,home,thumb,0
+SVM,home,up,1
+SVM,lb,clasp,0
+SVM,lb,down,0
+SVM,lb,home,0
+SVM,lb,lb,231
+SVM,lb,left,0
+SVM,lb,leftrunning,0
+SVM,lb,lt,0
+SVM,lb,paper,0
+SVM,lb,rb,0
+SVM,lb,right,0
+SVM,lb,rock,0
+SVM,lb,rt,0
+SVM,lb,scissors,0
+SVM,lb,thumb,0
+SVM,lb,up,0
+SVM,left,clasp,0
+SVM,left,down,0
+SVM,left,home,0
+SVM,left,lb,6
+SVM,left,left,72
+SVM,left,leftrunning,0
+SVM,left,lt,6
+SVM,left,paper,7
+SVM,left,rb,0
+SVM,left,right,0
+SVM,left,rock,9
+SVM,left,rt,0
+SVM,left,scissors,9
+SVM,left,thumb,0
+SVM,left,up,0
+SVM,leftrunning,clasp,0
+SVM,leftrunning,down,0
+SVM,leftrunning,home,0
+SVM,leftrunning,lb,0
+SVM,leftrunning,left,0
+SVM,leftrunning,leftrunning,2
+SVM,leftrunning,lt,0
+SVM,leftrunning,paper,118
+SVM,leftrunning,rb,0
+SVM,leftrunning,right,0
+SVM,leftrunning,rock,0
+SVM,leftrunning,rt,0
+SVM,leftrunning,scissors,0
+SVM,leftrunning,thumb,0
+SVM,leftrunning,up,0
+SVM,lt,clasp,0
+SVM,lt,down,0
+SVM,lt,home,0
+SVM,lt,lb,0
+SVM,lt,left,0
+SVM,lt,leftrunning,0
+SVM,lt,lt,145
+SVM,lt,paper,9
+SVM,lt,rb,0
+SVM,lt,right,0
+SVM,lt,rock,0
+SVM,lt,rt,0
+SVM,lt,scissors,0
+SVM,lt,thumb,0
+SVM,lt,up,0
+SVM,paper,clasp,1
+SVM,paper,down,0
+SVM,paper,home,0
+SVM,paper,lb,0
+SVM,paper,left,0
+SVM,paper,leftrunning,0
+SVM,paper,lt,0
+SVM,paper,paper,116
+SVM,paper,rb,0
+SVM,paper,right,0
+SVM,paper,rock,0
+SVM,paper,rt,0
+SVM,paper,scissors,0
+SVM,paper,thumb,0
+SVM,paper,up,0
+SVM,rb,clasp,0
+SVM,rb,down,0
+SVM,rb,home,1
+SVM,rb,lb,0
+SVM,rb,left,0
+SVM,rb,leftrunning,0
+SVM,rb,lt,0
+SVM,rb,paper,3
+SVM,rb,rb,143
+SVM,rb,right,0
+SVM,rb,rock,0
+SVM,rb,rt,0
+SVM,rb,scissors,0
+SVM,rb,thumb,0
+SVM,rb,up,0
+SVM,right,clasp,40
+SVM,right,down,0
+SVM,right,home,0
+SVM,right,lb,0
+SVM,right,left,0
+SVM,right,leftrunning,0
+SVM,right,lt,0
+SVM,right,paper,1
+SVM,right,rb,0
+SVM,right,right,19
+SVM,right,rock,4
+SVM,right,rt,0
+SVM,right,scissors,6
+SVM,right,thumb,0
+SVM,right,up,2
+SVM,rock,clasp,1
+SVM,rock,down,0
+SVM,rock,home,0
+SVM,rock,lb,0
+SVM,rock,left,0
+SVM,rock,leftrunning,0
+SVM,rock,lt,0
+SVM,rock,paper,7
+SVM,rock,rb,0
+SVM,rock,right,0
+SVM,rock,rock,62
+SVM,rock,rt,0
+SVM,rock,scissors,0
+SVM,rock,thumb,0
+SVM,rock,up,0
+SVM,rt,clasp,0
+SVM,rt,down,0
+SVM,rt,home,1
+SVM,rt,lb,0
+SVM,rt,left,0
+SVM,rt,leftrunning,0
+SVM,rt,lt,0
+SVM,rt,paper,0
+SVM,rt,rb,0
+SVM,rt,right,0
+SVM,rt,rock,0
+SVM,rt,rt,187
+SVM,rt,scissors,0
+SVM,rt,thumb,0
+SVM,rt,up,0
+SVM,scissors,clasp,1
+SVM,scissors,down,0
+SVM,scissors,home,0
+SVM,scissors,lb,0
+SVM,scissors,left,0
+SVM,scissors,leftrunning,0
+SVM,scissors,lt,0
+SVM,scissors,paper,4
+SVM,scissors,rb,0
+SVM,scissors,right,0
+SVM,scissors,rock,0
+SVM,scissors,rt,0
+SVM,scissors,scissors,80
+SVM,scissors,thumb,0
+SVM,scissors,up,0
+SVM,thumb,clasp,0
+SVM,thumb,down,0
+SVM,thumb,home,0
+SVM,thumb,lb,0
+SVM,thumb,left,69
+SVM,thumb,leftrunning,0
+SVM,thumb,lt,0
+SVM,thumb,paper,0
+SVM,thumb,rb,0
+SVM,thumb,right,0
+SVM,thumb,rock,29
+SVM,thumb,rt,2
+SVM,thumb,scissors,0
+SVM,thumb,thumb,20
+SVM,thumb,up,0
+SVM,up,clasp,0
+SVM,up,down,2
+SVM,up,home,0
+SVM,up,lb,0
+SVM,up,left,0
+SVM,up,leftrunning,0
+SVM,up,lt,0
+SVM,up,paper,1
+SVM,up,rb,0
+SVM,up,right,0
+SVM,up,rock,33
+SVM,up,rt,2
+SVM,up,scissors,5
+SVM,up,thumb,22
+SVM,up,up,50
+KNN,clasp,clasp,140
+KNN,clasp,down,0
+KNN,clasp,home,25
+KNN,clasp,lb,7
+KNN,clasp,left,0
+KNN,clasp,leftrunning,0
+KNN,clasp,lt,2
+KNN,clasp,paper,26
+KNN,clasp,rb,1
+KNN,clasp,right,0
+KNN,clasp,rock,5
+KNN,clasp,rt,2
+KNN,clasp,scissors,6
+KNN,clasp,thumb,0
+KNN,clasp,up,0
+KNN,down,clasp,0
+KNN,down,down,245
+KNN,down,home,0
+KNN,down,lb,0
+KNN,down,left,0
+KNN,down,leftrunning,0
+KNN,down,lt,0
+KNN,down,paper,0
+KNN,down,rb,0
+KNN,down,right,0
+KNN,down,rock,0
+KNN,down,rt,0
+KNN,down,scissors,0
+KNN,down,thumb,0
+KNN,down,up,0
+KNN,home,clasp,0
+KNN,home,down,0
+KNN,home,home,119
+KNN,home,lb,0
+KNN,home,left,0
+KNN,home,leftrunning,0
+KNN,home,lt,17
+KNN,home,paper,2
+KNN,home,rb,0
+KNN,home,right,0
+KNN,home,rock,4
+KNN,home,rt,0
+KNN,home,scissors,47
+KNN,home,thumb,0
+KNN,home,up,0
+KNN,lb,clasp,0
+KNN,lb,down,0
+KNN,lb,home,0
+KNN,lb,lb,231
+KNN,lb,left,0
+KNN,lb,leftrunning,0
+KNN,lb,lt,0
+KNN,lb,paper,0
+KNN,lb,rb,0
+KNN,lb,right,0
+KNN,lb,rock,0
+KNN,lb,rt,0
+KNN,lb,scissors,0
+KNN,lb,thumb,0
+KNN,lb,up,0
+KNN,left,clasp,0
+KNN,left,down,0
+KNN,left,home,0
+KNN,left,lb,6
+KNN,left,left,73
+KNN,left,leftrunning,0
+KNN,left,lt,10
+KNN,left,paper,14
+KNN,left,rb,0
+KNN,left,right,0
+KNN,left,rock,5
+KNN,left,rt,0
+KNN,left,scissors,1
+KNN,left,thumb,0
+KNN,left,up,0
+KNN,leftrunning,clasp,0
+KNN,leftrunning,down,0
+KNN,leftrunning,home,0
+KNN,leftrunning,lb,0
+KNN,leftrunning,left,0
+KNN,leftrunning,leftrunning,8
+KNN,leftrunning,lt,0
+KNN,leftrunning,paper,112
+KNN,leftrunning,rb,0
+KNN,leftrunning,right,0
+KNN,leftrunning,rock,0
+KNN,leftrunning,rt,0
+KNN,leftrunning,scissors,0
+KNN,leftrunning,thumb,0
+KNN,leftrunning,up,0
+KNN,lt,clasp,0
+KNN,lt,down,0
+KNN,lt,home,0
+KNN,lt,lb,0
+KNN,lt,left,0
+KNN,lt,leftrunning,0
+KNN,lt,lt,21
+KNN,lt,paper,133
+KNN,lt,rb,0
+KNN,lt,right,0
+KNN,lt,rock,0
+KNN,lt,rt,0
+KNN,lt,scissors,0
+KNN,lt,thumb,0
+KNN,lt,up,0
+KNN,paper,clasp,2
+KNN,paper,down,0
+KNN,paper,home,0
+KNN,paper,lb,0
+KNN,paper,left,0
+KNN,paper,leftrunning,0
+KNN,paper,lt,0
+KNN,paper,paper,115
+KNN,paper,rb,0
+KNN,paper,right,0
+KNN,paper,rock,0
+KNN,paper,rt,0
+KNN,paper,scissors,0
+KNN,paper,thumb,0
+KNN,paper,up,0
+KNN,rb,clasp,0
+KNN,rb,down,0
+KNN,rb,home,6
+KNN,rb,lb,0
+KNN,rb,left,0
+KNN,rb,leftrunning,0
+KNN,rb,lt,0
+KNN,rb,paper,0
+KNN,rb,rb,141
+KNN,rb,right,0
+KNN,rb,rock,0
+KNN,rb,rt,0
+KNN,rb,scissors,0
+KNN,rb,thumb,0
+KNN,rb,up,0
+KNN,right,clasp,31
+KNN,right,down,0
+KNN,right,home,0
+KNN,right,lb,0
+KNN,right,left,0
+KNN,right,leftrunning,0
+KNN,right,lt,0
+KNN,right,paper,0
+KNN,right,rb,0
+KNN,right,right,22
+KNN,right,rock,1
+KNN,right,rt,0
+KNN,right,scissors,17
+KNN,right,thumb,0
+KNN,right,up,1
+KNN,rock,clasp,0
+KNN,rock,down,0
+KNN,rock,home,0
+KNN,rock,lb,0
+KNN,rock,left,0
+KNN,rock,leftrunning,0
+KNN,rock,lt,0
+KNN,rock,paper,1
+KNN,rock,rb,0
+KNN,rock,right,0
+KNN,rock,rock,64
+KNN,rock,rt,0
+KNN,rock,scissors,5
+KNN,rock,thumb,0
+KNN,rock,up,0
+KNN,rt,clasp,0
+KNN,rt,down,0
+KNN,rt,home,0
+KNN,rt,lb,0
+KNN,rt,left,0
+KNN,rt,leftrunning,0
+KNN,rt,lt,0
+KNN,rt,paper,0
+KNN,rt,rb,0
+KNN,rt,right,0
+KNN,rt,rock,0
+KNN,rt,rt,188
+KNN,rt,scissors,0
+KNN,rt,thumb,0
+KNN,rt,up,0
+KNN,scissors,clasp,2
+KNN,scissors,down,0
+KNN,scissors,home,0
+KNN,scissors,lb,0
+KNN,scissors,left,0
+KNN,scissors,leftrunning,0
+KNN,scissors,lt,0
+KNN,scissors,paper,3
+KNN,scissors,rb,0
+KNN,scissors,right,0
+KNN,scissors,rock,1
+KNN,scissors,rt,0
+KNN,scissors,scissors,79
+KNN,scissors,thumb,0
+KNN,scissors,up,0
+KNN,thumb,clasp,0
+KNN,thumb,down,0
+KNN,thumb,home,0
+KNN,thumb,lb,0
+KNN,thumb,left,72
+KNN,thumb,leftrunning,0
+KNN,thumb,lt,0
+KNN,thumb,paper,0
+KNN,thumb,rb,0
+KNN,thumb,right,0
+KNN,thumb,rock,32
+KNN,thumb,rt,16
+KNN,thumb,scissors,0
+KNN,thumb,thumb,0
+KNN,thumb,up,0
+KNN,up,clasp,21
+KNN,up,down,1
+KNN,up,home,0
+KNN,up,lb,0
+KNN,up,left,0
+KNN,up,leftrunning,0
+KNN,up,lt,0
+KNN,up,paper,0
+KNN,up,rb,0
+KNN,up,right,0
+KNN,up,rock,27
+KNN,up,rt,1
+KNN,up,scissors,1
+KNN,up,thumb,14
+KNN,up,up,50
+Stacking Ensemble,clasp,clasp,150
+Stacking Ensemble,clasp,down,0
+Stacking Ensemble,clasp,home,17
+Stacking Ensemble,clasp,lb,7
+Stacking Ensemble,clasp,left,0
+Stacking Ensemble,clasp,leftrunning,0
+Stacking Ensemble,clasp,lt,2
+Stacking Ensemble,clasp,paper,35
+Stacking Ensemble,clasp,rb,0
+Stacking Ensemble,clasp,right,0
+Stacking Ensemble,clasp,rock,1
+Stacking Ensemble,clasp,rt,1
+Stacking Ensemble,clasp,scissors,1
+Stacking Ensemble,clasp,thumb,0
+Stacking Ensemble,clasp,up,0
+Stacking Ensemble,down,clasp,0
+Stacking Ensemble,down,down,245
+Stacking Ensemble,down,home,0
+Stacking Ensemble,down,lb,0
+Stacking Ensemble,down,left,0
+Stacking Ensemble,down,leftrunning,0
+Stacking Ensemble,down,lt,0
+Stacking Ensemble,down,paper,0
+Stacking Ensemble,down,rb,0
+Stacking Ensemble,down,right,0
+Stacking Ensemble,down,rock,0
+Stacking Ensemble,down,rt,0
+Stacking Ensemble,down,scissors,0
+Stacking Ensemble,down,thumb,0
+Stacking Ensemble,down,up,0
+Stacking Ensemble,home,clasp,0
+Stacking Ensemble,home,down,0
+Stacking Ensemble,home,home,148
+Stacking Ensemble,home,lb,0
+Stacking Ensemble,home,left,0
+Stacking Ensemble,home,leftrunning,0
+Stacking Ensemble,home,lt,20
+Stacking Ensemble,home,paper,7
+Stacking Ensemble,home,rb,0
+Stacking Ensemble,home,right,0
+Stacking Ensemble,home,rock,0
+Stacking Ensemble,home,rt,0
+Stacking Ensemble,home,scissors,13
+Stacking Ensemble,home,thumb,0
+Stacking Ensemble,home,up,1
+Stacking Ensemble,lb,clasp,0
+Stacking Ensemble,lb,down,0
+Stacking Ensemble,lb,home,0
+Stacking Ensemble,lb,lb,231
+Stacking Ensemble,lb,left,0
+Stacking Ensemble,lb,leftrunning,0
+Stacking Ensemble,lb,lt,0
+Stacking Ensemble,lb,paper,0
+Stacking Ensemble,lb,rb,0
+Stacking Ensemble,lb,right,0
+Stacking Ensemble,lb,rock,0
+Stacking Ensemble,lb,rt,0
+Stacking Ensemble,lb,scissors,0
+Stacking Ensemble,lb,thumb,0
+Stacking Ensemble,lb,up,0
+Stacking Ensemble,left,clasp,0
+Stacking Ensemble,left,down,0
+Stacking Ensemble,left,home,0
+Stacking Ensemble,left,lb,3
+Stacking Ensemble,left,left,72
+Stacking Ensemble,left,leftrunning,0
+Stacking Ensemble,left,lt,12
+Stacking Ensemble,left,paper,6
+Stacking Ensemble,left,rb,0
+Stacking Ensemble,left,right,0
+Stacking Ensemble,left,rock,6
+Stacking Ensemble,left,rt,0
+Stacking Ensemble,left,scissors,10
+Stacking Ensemble,left,thumb,0
+Stacking Ensemble,left,up,0
+Stacking Ensemble,leftrunning,clasp,0
+Stacking Ensemble,leftrunning,down,0
+Stacking Ensemble,leftrunning,home,0
+Stacking Ensemble,leftrunning,lb,0
+Stacking Ensemble,leftrunning,left,0
+Stacking Ensemble,leftrunning,leftrunning,2
+Stacking Ensemble,leftrunning,lt,0
+Stacking Ensemble,leftrunning,paper,118
+Stacking Ensemble,leftrunning,rb,0
+Stacking Ensemble,leftrunning,right,0
+Stacking Ensemble,leftrunning,rock,0
+Stacking Ensemble,leftrunning,rt,0
+Stacking Ensemble,leftrunning,scissors,0
+Stacking Ensemble,leftrunning,thumb,0
+Stacking Ensemble,leftrunning,up,0
+Stacking Ensemble,lt,clasp,0
+Stacking Ensemble,lt,down,0
+Stacking Ensemble,lt,home,0
+Stacking Ensemble,lt,lb,0
+Stacking Ensemble,lt,left,0
+Stacking Ensemble,lt,leftrunning,0
+Stacking Ensemble,lt,lt,146
+Stacking Ensemble,lt,paper,8
+Stacking Ensemble,lt,rb,0
+Stacking Ensemble,lt,right,0
+Stacking Ensemble,lt,rock,0
+Stacking Ensemble,lt,rt,0
+Stacking Ensemble,lt,scissors,0
+Stacking Ensemble,lt,thumb,0
+Stacking Ensemble,lt,up,0
+Stacking Ensemble,paper,clasp,1
+Stacking Ensemble,paper,down,0
+Stacking Ensemble,paper,home,0
+Stacking Ensemble,paper,lb,0
+Stacking Ensemble,paper,left,0
+Stacking Ensemble,paper,leftrunning,0
+Stacking Ensemble,paper,lt,0
+Stacking Ensemble,paper,paper,116
+Stacking Ensemble,paper,rb,0
+Stacking Ensemble,paper,right,0
+Stacking Ensemble,paper,rock,0
+Stacking Ensemble,paper,rt,0
+Stacking Ensemble,paper,scissors,0
+Stacking Ensemble,paper,thumb,0
+Stacking Ensemble,paper,up,0
+Stacking Ensemble,rb,clasp,0
+Stacking Ensemble,rb,down,0
+Stacking Ensemble,rb,home,10
+Stacking Ensemble,rb,lb,0
+Stacking Ensemble,rb,left,0
+Stacking Ensemble,rb,leftrunning,0
+Stacking Ensemble,rb,lt,0
+Stacking Ensemble,rb,paper,2
+Stacking Ensemble,rb,rb,135
+Stacking Ensemble,rb,right,0
+Stacking Ensemble,rb,rock,0
+Stacking Ensemble,rb,rt,0
+Stacking Ensemble,rb,scissors,0
+Stacking Ensemble,rb,thumb,0
+Stacking Ensemble,rb,up,0
+Stacking Ensemble,right,clasp,38
+Stacking Ensemble,right,down,0
+Stacking Ensemble,right,home,0
+Stacking Ensemble,right,lb,0
+Stacking Ensemble,right,left,0
+Stacking Ensemble,right,leftrunning,0
+Stacking Ensemble,right,lt,0
+Stacking Ensemble,right,paper,1
+Stacking Ensemble,right,rb,0
+Stacking Ensemble,right,right,21
+Stacking Ensemble,right,rock,2
+Stacking Ensemble,right,rt,0
+Stacking Ensemble,right,scissors,8
+Stacking Ensemble,right,thumb,0
+Stacking Ensemble,right,up,2
+Stacking Ensemble,rock,clasp,1
+Stacking Ensemble,rock,down,0
+Stacking Ensemble,rock,home,0
+Stacking Ensemble,rock,lb,0
+Stacking Ensemble,rock,left,0
+Stacking Ensemble,rock,leftrunning,0
+Stacking Ensemble,rock,lt,0
+Stacking Ensemble,rock,paper,8
+Stacking Ensemble,rock,rb,0
+Stacking Ensemble,rock,right,0
+Stacking Ensemble,rock,rock,61
+Stacking Ensemble,rock,rt,0
+Stacking Ensemble,rock,scissors,0
+Stacking Ensemble,rock,thumb,0
+Stacking Ensemble,rock,up,0
+Stacking Ensemble,rt,clasp,0
+Stacking Ensemble,rt,down,0
+Stacking Ensemble,rt,home,0
+Stacking Ensemble,rt,lb,0
+Stacking Ensemble,rt,left,0
+Stacking Ensemble,rt,leftrunning,0
+Stacking Ensemble,rt,lt,0
+Stacking Ensemble,rt,paper,0
+Stacking Ensemble,rt,rb,0
+Stacking Ensemble,rt,right,0
+Stacking Ensemble,rt,rock,0
+Stacking Ensemble,rt,rt,188
+Stacking Ensemble,rt,scissors,0
+Stacking Ensemble,rt,thumb,0
+Stacking Ensemble,rt,up,0
+Stacking Ensemble,scissors,clasp,0
+Stacking Ensemble,scissors,down,0
+Stacking Ensemble,scissors,home,0
+Stacking Ensemble,scissors,lb,0
+Stacking Ensemble,scissors,left,0
+Stacking Ensemble,scissors,leftrunning,0
+Stacking Ensemble,scissors,lt,0
+Stacking Ensemble,scissors,paper,4
+Stacking Ensemble,scissors,rb,0
+Stacking Ensemble,scissors,right,0
+Stacking Ensemble,scissors,rock,0
+Stacking Ensemble,scissors,rt,0
+Stacking Ensemble,scissors,scissors,80
+Stacking Ensemble,scissors,thumb,0
+Stacking Ensemble,scissors,up,1
+Stacking Ensemble,thumb,clasp,0
+Stacking Ensemble,thumb,down,0
+Stacking Ensemble,thumb,home,0
+Stacking Ensemble,thumb,lb,0
+Stacking Ensemble,thumb,left,0
+Stacking Ensemble,thumb,leftrunning,0
+Stacking Ensemble,thumb,lt,0
+Stacking Ensemble,thumb,paper,0
+Stacking Ensemble,thumb,rb,0
+Stacking Ensemble,thumb,right,0
+Stacking Ensemble,thumb,rock,0
+Stacking Ensemble,thumb,rt,0
+Stacking Ensemble,thumb,scissors,0
+Stacking Ensemble,thumb,thumb,120
+Stacking Ensemble,thumb,up,0
+Stacking Ensemble,up,clasp,0
+Stacking Ensemble,up,down,4
+Stacking Ensemble,up,home,0
+Stacking Ensemble,up,lb,0
+Stacking Ensemble,up,left,0
+Stacking Ensemble,up,leftrunning,0
+Stacking Ensemble,up,lt,2
+Stacking Ensemble,up,paper,0
+Stacking Ensemble,up,rb,0
+Stacking Ensemble,up,right,0
+Stacking Ensemble,up,rock,25
+Stacking Ensemble,up,rt,1
+Stacking Ensemble,up,scissors,5
+Stacking Ensemble,up,thumb,23
+Stacking Ensemble,up,up,55
